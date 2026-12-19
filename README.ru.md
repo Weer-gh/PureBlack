@@ -4,9 +4,23 @@
 
 # SONIQ
 
-Офлайн-плеер для Android 9 и новее. Собирает локальные FLAC и MP3 в библиотеку, показывает обложки и автоматически выбирает доступный режим вывода звука.
+Офлайн-плеер для Android 9+ и macOS 13+. Слушайте музыку из своей коллекции без учётной записи.
 
-**[Скачать APK v1.15](https://github.com/Weer-gh/SONIQ/releases/download/v1.15/SONIQ-1.15-release.apk)** · [Проверки](checks/README.md)
+**[Android APK](https://github.com/Weer-gh/SONIQ/releases/download/v1.15/SONIQ-1.15-release.apk) · [macOS ZIP](https://github.com/Weer-gh/SONIQ/releases/download/v1.15/SONIQ-1.15-macOS.zip)** · Версия 1.15
+
+## macOS · Apple Silicon и Intel
+
+![SONIQ на macOS с тестовой библиотекой](screenshots/macOS.png)
+
+Распакуйте ZIP и переместите SONIQ в «Программы». Сборка с локальной подписью не прошла нотариальную проверку Apple. При первом запуске macOS может заблокировать приложение.
+
+Нажмите ⌘O и выберите файлы или папку с музыкой. Для поиска нажмите ⌘F. Откройте альбом и нажмите на трек, чтобы запустить воспроизведение. Через контекстное меню трека можно создать плейлист. Язык меняется в Settings → Language.
+
+Для сборки из исходников с установленным Xcode выполните `./macOS/build.sh`. Приложение и ZIP появятся в `macOS/build/`.
+
+## Android
+
+[Проверки](checks/README.md)
 
 ## Первое прослушивание
 

@@ -4,9 +4,23 @@ English · [Русский](README.ru.md)
 
 # SONIQ
 
-An offline music player for Android 9 and up. Browse local FLAC and MP3 albums, build playlists and inspect the audio path from file to output device. SONIQ requires no internet permission.
+Offline music player for Android 9+ and macOS 13+. Listen to your own music without an account.
 
-**[Download SONIQ 1.15](https://github.com/Weer-gh/SONIQ/releases/download/v1.15/SONIQ-1.15-release.apk)** · [Roadmap](docs/roadmap.md)
+**[Android APK](https://github.com/Weer-gh/SONIQ/releases/download/v1.15/SONIQ-1.15-release.apk) · [macOS ZIP](https://github.com/Weer-gh/SONIQ/releases/download/v1.15/SONIQ-1.15-macOS.zip)** · Version 1.15
+
+## macOS · Apple Silicon and Intel
+
+![SONIQ on macOS with a sample library](screenshots/macOS.png)
+
+Unzip the archive and move SONIQ to Applications. This build is ad hoc signed and has not been notarized by Apple. macOS may block the first launch.
+
+Press ⌘O to import files or a music folder and ⌘F to search. Open an album and click a track to play it. Right-click a track to create a playlist. Switch between English and Russian in Settings → Language.
+
+To build from source with Xcode installed, run `./macOS/build.sh`. The app and ZIP are written to `macOS/build/`.
+
+## Android
+
+[Roadmap](docs/roadmap.md)
 
 ## Library and playback
 
